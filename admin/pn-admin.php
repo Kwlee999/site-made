@@ -8,8 +8,8 @@ requireRole('admin');
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pilih Portal - Admin</title>
-  <link rel="stylesheet" href="../admin/pn-admin.css">
-  <link rel="stylesheet" href="../account-nav.css">
+  <link rel="stylesheet" href="../assets/pn-admin.css">
+  <link rel="stylesheet" href="../assets/account-nav.css">
 </head>
 <body>
 

@@ -115,9 +115,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Profile Akun</title>
-    <link rel="stylesheet" href="home.css">
-    <link rel="stylesheet" href="../account-nav.css">
-    <link rel="stylesheet" href="profile.css">
+    <link rel="stylesheet" href="../assets/home.css">
+    <link rel="stylesheet" href="../assets/account-nav.css">
+    <link rel="stylesheet" href="../assets/profile.css">
 </head>
 
 <body>

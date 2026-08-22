@@ -91,7 +91,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Auth & Error Handling Module</title>
-    <link rel="stylesheet" href="au-er.css">
+    <link rel="stylesheet" href="../assets/au-er.css">
 </head>
 
 <body>

@@ -29,9 +29,9 @@ $members = mysqli_query($koneksi, "SELECT id, name, photo, task FROM users ORDER
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard Anggota</title>
-    <link rel="stylesheet" href="home.css">
-    <link rel="stylesheet" href="../account-nav.css">
-    <link rel="stylesheet" href="anggota.css">
+    <link rel="stylesheet" href="../assets/home.css">
+    <link rel="stylesheet" href="../assets/account-nav.css">
+    <link rel="stylesheet" href="../assets/anggota.css">
 </head>
 
 <body>

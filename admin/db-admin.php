@@ -24,8 +24,8 @@ $members = mysqli_query($koneksi, "SELECT id, name, email, photo, task FROM user
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin Dashboard & Multi-Section App</title>
-    <link rel="stylesheet" href="db-admin.css">
-    <link rel="stylesheet" href="../account-nav.css">
+    <link rel="stylesheet" href="../assets/db-admin.css">
+    <link rel="stylesheet" href="../assets/account-nav.css">
 </head>
 
 <body>
